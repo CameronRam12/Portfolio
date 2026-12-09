@@ -18,5 +18,11 @@ My name is Cameron Ramirez, I am a freshman at Oregon State University I’m stu
 - Experience in Java
 
 
+
+## Some skills that I am actively developing are: 
+- creativity
+- technology
+
+
 ## Projects 
 Projects in progress!
