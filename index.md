@@ -25,7 +25,7 @@ My name is Cameron Ramirez, I am a freshman at Oregon State University I’m stu
 
 
 ## Projects 
-Projects are currently in project. 
+Projects are currently in progress.
 
 
 ## Career goals
