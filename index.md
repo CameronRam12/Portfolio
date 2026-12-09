@@ -25,10 +25,10 @@ My name is Cameron Ramirez, I am a freshman at Oregon State University I’m stu
 
 
 ## Projects 
-Projects in progress!
+Projects are currently in project. 
 
 
 ## Career goals
-
+My career goal is to be a quantitative analyst. As I was going through jobs that involved both Mathematics and Data Science, being a quantitative analyst stood out to me because I can use my expertise learned through studying both my majors to excel. The idea of being able to help a company evaluate where the biggest risks are within their systems, then helping to manage them while finding strong next steps is something that fascinates me. This job is no doubt statistics-heavy, as I will have to use statistics to conduct analysis and predict future models, which is something I am passionate about. With this job, I would need to continue to grow in my self-skills, especially learning programming, as that is a technical skill vital to working in the industry.  Additionally, I find that I also need to work on learning how to communicate complex situations to others who do not understand the field because it is needed to be able to present in others who do not understand the work like I do. My time at Oregon State and in graduate school will better prepare me, as I will grow my skills in my classes and take advantage of my many opportunities. 
 
 
